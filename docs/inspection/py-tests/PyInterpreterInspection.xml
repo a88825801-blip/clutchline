@@ -1,0 +1,26 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_leaderboard.py</file>
+  <line>1</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_leaderboard.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;Unit tests for the CLUTCHLINE booth leaderboard store.&quot;&quot;&quot; from __future__ import annotations im...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>5752</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_booth_server.py</file>
+  <line>1</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_booth_server.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;HTTP tests for the CLUTCHLINE booth server (real socket, ephemeral port).&quot;&quot;&quot; from __future__ imp...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>5800</length>
+</problem>
+</problems>

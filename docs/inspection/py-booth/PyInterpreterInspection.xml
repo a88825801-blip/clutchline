@@ -1,0 +1,38 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/booth/leaderboard.py</file>
+  <line>1</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth/leaderboard.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;CLUTCHLINE booth leaderboard storage. A tiny SQLite-backed store (Python standard library only) ...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>6843</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/booth/booth_server.py</file>
+  <line>1</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth/booth_server.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>#!/usr/bin/env python3 &quot;&quot;&quot;CLUTCHLINE booth server. Serves the static game (index.html / display.htm...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>7419</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/booth/__init__.py</file>
+  <line>1</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth/__init__.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>&quot;&quot;&quot;CLUTCHLINE booth tooling (local leaderboard server and storage).&quot;&quot;&quot;</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>71</length>
+</problem>
+</problems>

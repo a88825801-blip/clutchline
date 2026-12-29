@@ -1,0 +1,37 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/booth/leaderboard.py</file>
+  <line>72</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth/leaderboard.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>str | Path</highlighted_element>
+  <language>Python</language>
+  <offset>32</offset>
+  <length>10</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/booth/booth_server.py</file>
+  <line>146</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth/booth_server.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>str | Path</highlighted_element>
+  <language>Python</language>
+  <offset>10</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/booth/booth_server.py</file>
+  <line>162</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/booth/booth_server.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type hints definitions and usages</problem_class>
+  <description>Type hint is invalid or refers to the expression which is not a correct type</description>
+  <highlighted_element>list[str] | None</highlighted_element>
+  <language>Python</language>
+  <offset>15</offset>
+  <length>16</length>
+</problem>
+</problems>

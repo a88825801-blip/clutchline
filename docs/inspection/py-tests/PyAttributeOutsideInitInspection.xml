@@ -1,0 +1,47 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/test_leaderboard.py</file>
+  <line>80</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_leaderboard.py" />
+  <problem_class id="PyAttributeOutsideInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">An instance attribute is defined outside `__init__`</problem_class>
+  <description>Instance attribute tmp defined outside __init__</description>
+  <highlighted_element>self.tmp</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_leaderboard.py</file>
+  <line>81</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_leaderboard.py" />
+  <problem_class id="PyAttributeOutsideInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">An instance attribute is defined outside `__init__`</problem_class>
+  <description>Instance attribute db_path defined outside __init__</description>
+  <highlighted_element>self.db_path</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_leaderboard.py</file>
+  <line>82</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_leaderboard.py" />
+  <problem_class id="PyAttributeOutsideInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">An instance attribute is defined outside `__init__`</problem_class>
+  <description>Instance attribute store defined outside __init__</description>
+  <highlighted_element>self.store</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/test_leaderboard.py</file>
+  <line>111</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/test_leaderboard.py" />
+  <problem_class id="PyAttributeOutsideInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">An instance attribute is defined outside `__init__`</problem_class>
+  <description>Instance attribute store defined outside __init__</description>
+  <highlighted_element>self.store</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>10</length>
+</problem>
+</problems>

@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/e2e_playwright.py</file>
+  <line>1</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/e2e_playwright.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">An invalid interpreter</problem_class>
+  <description>No Python interpreter configured for the project</description>
+  <highlighted_element>#!/usr/bin/env python3 &quot;&quot;&quot;Optional end-to-end smoke test for CLUTCHLINE (Playwright + headless Chrom...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>7472</length>
+</problem>
+</problems>

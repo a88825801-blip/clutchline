@@ -1,0 +1,1125 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>3</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;require()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>require</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>4</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;require()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>require</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>5</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;require()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>require</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>7</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;require()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>require</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>7</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;join()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>join</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>7</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type __dirname #loc</description>
+  <highlighted_element>__dirname</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>10</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>11</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>12</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>13</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>14</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>15</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>16</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>17</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>18</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>19</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>23</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>24</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>25</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>30</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>31</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>32</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>33</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>36</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>39</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>40</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>41</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>44</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>45</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>48</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>49</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>50</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>51</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>55</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>56</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>57</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>58</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>59</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>63</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>64</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>65</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>66</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>67</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>71</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>72</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>73</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>74</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>75</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>76</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>77</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>81</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>82</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>83</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>84</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>85</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>86</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>87</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>88</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>89</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>90</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>91</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>92</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>96</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>97</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>98</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>99</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>100</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>116</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;deepEqual()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>deepEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>117</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;map()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>map</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>120</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;deepEqual()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>deepEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>121</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;map()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>map</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>124</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>124</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Array #loc</description>
+  <highlighted_element>Array</highlighted_element>
+  <language>JavaScript</language>
+  <offset>31</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>124</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;from()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>from</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>128</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type Array #loc</description>
+  <highlighted_element>Array</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>128</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;from()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>from</highlighted_element>
+  <language>JavaScript</language>
+  <offset>21</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>129</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>130</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;concat()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>concat</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>131</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>132</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>133</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>134</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>143</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>144</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>145</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>146</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;deepEqual()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>deepEqual</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>147</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;map()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>map</highlighted_element>
+  <language>JavaScript</language>
+  <offset>15</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>157</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>158</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>159</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>173</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>174</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>175</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>176</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>177</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>178</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>179</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>183</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>184</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>185</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>186</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/tests/js/core.test.js</file>
+  <line>187</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/tests/js/core.test.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>&lt;html&gt;Unresolved function or method &lt;code&gt;&lt;span style=&quot;&quot;&gt;equal()&lt;/span&gt;&lt;/code&gt; #loc&lt;/html&gt;</description>
+  <highlighted_element>equal</highlighted_element>
+  <language>JavaScript</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem>
+</problems>

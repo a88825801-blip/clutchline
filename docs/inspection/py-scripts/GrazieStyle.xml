@@ -1,0 +1,36 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/scripts/e2e_playwright.py</file>
+  <line>42</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/e2e_playwright.py" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-er' instead of '-re'</description>
+  <highlighted_element>centre</highlighted_element>
+  <language>Python</language>
+  <offset>69</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/e2e_playwright.py</file>
+  <line>55</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/e2e_playwright.py" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>American English uses '-er' instead of '-re'</description>
+  <highlighted_element>centre</highlighted_element>
+  <language>Python</language>
+  <offset>64</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/scripts/e2e_playwright.py</file>
+  <line>55</line>
+  <module>clutchline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/scripts/e2e_playwright.py" />
+  <problem_class id="GrazieStyle" severity="STYLE_SUGGESTION" attribute_key="TEXT_STYLE_SUGGESTION">Style</problem_class>
+  <description>A determiner may be missing.</description>
+  <highlighted_element>easiest</highlighted_element>
+  <language>Python</language>
+  <offset>74</offset>
+  <length>7</length>
+</problem>
+</problems>

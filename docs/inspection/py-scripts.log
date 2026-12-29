@@ -1,0 +1,82 @@
+[0.022s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "com.intellij.util.lang.PathClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-30 07:33:51,596 [   1246]   WARN - c.i.o.u.r.overrides - Conflicting registry key definition for key ide.exceptions.show.interactive: it was defined by plugin com.intellij but redefined by plugin com.intellij. Consider adding overrides="true" for one of the plugins, see the documentation for com.intellij.openapi.util.registry.RegistryKeyBean.overrides for more details.
+Starting up PyCharm 2025.3 (build PY-253.28294.336)…done.
+Opening project…
+2026-12-30 07:33:55,188 [   4838]   WARN - #c.i.e.RunManager - Must be not called before project components initialized
+2026-12-30 07:33:55,306 [   4956]   WARN - #c.i.e.RunManager - Must be not called before project components initialized
+done.
+Initializing project…Using default project profile
+done.
+Inspecting with the 'Project Default' profile
+
+Detected 0 package.json files under the project to install dependencies
+Scanning scope…
+2026-12-30 07:33:57,314 [   6964]   WARN - #c.i.s.SpellCheckerManager - Couldn't load dictionary vue.dic with loader 'class org.jetbrains.vuejs.spellchecker.VueSpellcheckingDictionaryProvider'
+2026-12-30 07:33:58,138 [   7788]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDefault.xml
+2026-12-30 07:33:58,142 [   7792]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/sassDefault.xml
+2026-12-30 07:33:58,146 [   7796]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDarcula.xml
+2026-12-30 07:34:00,371 [  10021] SEVERE - #c.i.i.s.i.StartupManagerImpl - fromJson(...) must not be null [Plugin: PythonCore]
+com.intellij.diagnostic.PluginException: fromJson(...) must not be null [Plugin: PythonCore]
+	at com.intellij.ide.startup.impl.StartupManagerImplKt$launchActivity$1.invokeSuspend(StartupManagerImpl.kt:517)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+Caused by: java.lang.NullPointerException: fromJson(...) must not be null
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$tryLoadFromFile$2.invokeSuspend(PypiPackageCache.kt:116)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$tryLoadFromFile$2.invoke(PypiPackageCache.kt)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$tryLoadFromFile$2.invoke(PypiPackageCache.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:166)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.tryLoadFromFile(PypiPackageCache.kt:105)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.access$tryLoadFromFile(PypiPackageCache.kt:38)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$reloadCache$3.invokeSuspend(PypiPackageCache.kt:88)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$reloadCache$3.invoke(PypiPackageCache.kt)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache$reloadCache$3.invoke(PypiPackageCache.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:44)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:166)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.reloadCache$suspendImpl(PypiPackageCache.kt:87)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.reloadCache(PypiPackageCache.kt)
+	at com.jetbrains.python.packaging.pip.PypiPackageCache.reloadCache$default(PypiPackageCache.kt:76)
+	at com.jetbrains.python.packaging.management.PythonPackagesUpdater$execute$2.invokeSuspend(PythonPackagesUpdater.kt:27)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.SoftLimitedDispatcher$Worker.run(SoftLimitedDispatcher.kt:130)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:1188)
+	... 2 more
+2026-12-30 07:34:00,373 [  10023] SEVERE - #c.i.i.s.i.StartupManagerImpl - PyCharm 2025.3  Build #PY-253.28294.336
+2026-12-30 07:34:00,374 [  10024] SEVERE - #c.i.i.s.i.StartupManagerImpl - JDK: 21.0.8; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-12-30 07:34:00,374 [  10024] SEVERE - #c.i.i.s.i.StartupManagerImpl - OS: Linux
+2026-12-30 07:34:00,375 [  10025] SEVERE - #c.i.i.s.i.StartupManagerImpl - Plugin to blame: Python Community Edition version: 253.28294.336
+2026-12-30 07:34:00,375 [  10025] SEVERE - #c.i.i.s.i.StartupManagerImpl - Last Action: 
+Analyzing code in …/scripts/e2e_playwright.py
+
+Done.
+
+2026-12-30 07:34:01,608 [  11258] SEVERE - #c.i.c.InspectionsResultUtil - Descriptions are missed for tools: BeatScheduleCeleryTaskInspection, PyShadowingBuiltinsInspection, PyPep8NamingInspection, MongoJSResolveInspection, MongoJSDeprecationInspection, MsBuiltinInspection, MsOrderByInspection, OraOverloadInspection, OraUnmatchedForwardDeclarationInspection, OraMissingBodyInspection, PgSelectFromProcedureInspection, MysqlLoadDataPathInspection, MysqlSpaceAfterFunctionNameInspection, MysqlParsingInspection
+java.lang.Throwable: Descriptions are missed for tools: BeatScheduleCeleryTaskInspection, PyShadowingBuiltinsInspection, PyPep8NamingInspection, MongoJSResolveInspection, MongoJSDeprecationInspection, MsBuiltinInspection, MsOrderByInspection, OraOverloadInspection, OraUnmatchedForwardDeclarationInspection, OraMissingBodyInspection, PgSelectFromProcedureInspection, MysqlLoadDataPathInspection, MysqlSpaceAfterFunctionNameInspection, MysqlParsingInspection
+	at com.intellij.openapi.diagnostic.Logger.error(Logger.java:375)
+	at com.intellij.codeInspection.InspectionsResultUtil.describeInspections(InspectionsResultUtil.java:98)
+	at com.intellij.codeInspection.InspectionApplicationBase.runAnalysis(InspectionApplicationBase.java:518)
+	at com.intellij.codeInspection.InspectionApplicationBase.runAnalysisOnScope(InspectionApplicationBase.java:451)
+	at com.intellij.codeInspection.InspectionApplicationBase.run(InspectionApplicationBase.java:233)
+	at com.intellij.codeInspection.InspectionApplicationBase.execute(InspectionApplicationBase.java:179)
+	at com.intellij.codeInspection.InspectionApplicationBase.startup(InspectionApplicationBase.java:138)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1491)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:2073)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2035)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+2026-12-30 07:34:01,608 [  11258] SEVERE - #c.i.c.InspectionsResultUtil - PyCharm 2025.3  Build #PY-253.28294.336
+2026-12-30 07:34:01,609 [  11259] SEVERE - #c.i.c.InspectionsResultUtil - JDK: 21.0.8; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-12-30 07:34:01,609 [  11259] SEVERE - #c.i.c.InspectionsResultUtil - OS: Linux
+2026-12-30 07:34:01,609 [  11259] SEVERE - #c.i.c.InspectionsResultUtil - Last Action: 

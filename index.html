@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>CLUTCHLINE — Sky's The Limit Reflex Combine</title>
+    <meta
+      name="description"
+      content="CLUTCHLINE is a 45-second reflex mini game for the Cloud9 x JetBrains Sky's The Limit 2026 hackathon: click cyan targets, avoid red decoys, pop overdrive, and climb the offline booth leaderboard."
+    />
+    <meta name="theme-color" content="#04101f" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <main class="viewport">
+      <div id="stage" class="stage">
+        <canvas
+          id="game"
+          width="1280"
+          height="720"
+          tabindex="0"
+          aria-label="CLUTCHLINE game. Click the cyan targets before their ring closes, avoid red decoys, and activate overdrive when charged."
+        ></canvas>
+      </div>
+      <div id="live" class="sr-only" aria-live="polite"></div>
+    </main>
+    <script src="assets/core.js"></script>
+    <script src="assets/audio.js"></script>
+    <script src="assets/leaderboard.js"></script>
+    <script src="assets/game.js"></script>
+  </body>
+</html>

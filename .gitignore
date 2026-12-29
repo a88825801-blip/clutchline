@@ -1,0 +1,27 @@
+# Sky's The Limit 2026 hackathon data: licensed, must never be committed
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+
+# booth data / local databases
+booth_data/
+*.sqlite3
+*.sqlite
+*.db
+e2e-booth.sqlite3
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# node
+node_modules/
+
+# OS / editors (the PyCharm .idea project is intentionally committed as supporting evidence)
+.DS_Store
+Thumbs.db
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>CLUTCHLINE — Booth Display</title>
+    <meta name="description" content="Live top-10 leaderboard for the CLUTCHLINE event mini game. Runs offline on the booth network." />
+    <meta name="theme-color" content="#04101f" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body class="display-body">
+    <div class="display-wrap">
+      <header class="display-head">
+        <div class="brand">
+          <span class="brand-mark">CLUTCHLINE</span>
+          <span class="brand-sub">CLOUD9 × JETBRAINS · SKY'S THE LIMIT 2026 · EVENT MINI GAME</span>
+        </div>
+        <div class="live-badge">
+          <span class="dot" aria-hidden="true"></span>
+          BOOTH LEADERBOARD
+          <span id="mode-badge">LOCAL</span>
+        </div>
+      </header>
+
+      <main class="display-main">
+        <section class="hero">
+          <div class="hero-kicker">45 SECOND REFLEX COMBINE</div>
+          <h1 class="hero-title">BEAT THE<br />BOOTH.</h1>
+          <p class="hero-copy">
+            Grab the mouse. Click the cyan targets before their ring closes, dodge the red decoys, and pop
+            OVERDRIVE for double points. Your initials go straight onto this board.
+          </p>
+          <div class="hero-chips">
+            <span class="chip">45s RUN</span>
+            <span class="chip">MOUSE ONLY</span>
+            <span class="chip">OFFLINE READY</span>
+            <span class="chip">PRESS F FOR FULLSCREEN</span>
+          </div>
+        </section>
+
+        <section class="board-panel" aria-label="Top 10 leaderboard">
+          <div class="board-head">
+            <span>TOP 10</span>
+            <span id="board-updated">—</span>
+          </div>
+          <ol id="board" class="board"></ol>
+        </section>
+      </main>
+
+      <footer class="display-foot">
+        <div class="ticker quiet" id="ticker">Waiting for the next run…</div>
+        <div class="clock" id="clock">--:--:--</div>
+      </footer>
+    </div>
+
+    <script src="assets/core.js"></script>
+    <script src="assets/leaderboard.js"></script>
+    <script src="assets/display.js"></script>
+  </body>
+</html>
