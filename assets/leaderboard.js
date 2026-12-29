@@ -52,10 +52,14 @@
     }
   }
 
+  function apiUrl(path) {
+    return new URL(String(path).replace(/^\//, ''), root.location.href).toString();
+  }
+
   function api(path, options) {
     var opts = options || {};
     opts.headers = Object.assign({ 'Content-Type': 'application/json' }, opts.headers || {});
-    return root.fetch(path, opts).then(function (res) {
+    return root.fetch(apiUrl(path), opts).then(function (res) {
       if (!res.ok) {
         return res.json().catch(function () { return {}; }).then(function (body) {
           throw new Error(body.error || ('HTTP ' + res.status));
@@ -76,7 +80,7 @@
         return Promise.resolve(mode);
       }
       return root
-        .fetch('/api/health', { cache: 'no-store' })
+        .fetch(apiUrl('api/health'), { cache: 'no-store' })
         .then(function (res) {
           return res.ok ? res.json() : null;
         })

@@ -56,7 +56,7 @@ python3 -m http.server 8000
 # open http://localhost:8000/display.html (second screen / same browser window works)
 ```
 
-> Opening `index.html` from the file system also works; the booth API check simply falls back to localStorage mode.
+> Opening `index.html` from the file system also works; the booth API check simply falls back to localStorage mode. On GitHub Pages the tiny static file `api/health` answers `{"booth": false}` so the game quietly stays in local mode (shared across tabs of the same browser via `BroadcastChannel`).
 
 ### 2. Booth server (recommended for events, offline)
 
